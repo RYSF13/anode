@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+<!--
+	================================
+	      _                _
+	     /_\  _ _  ___  __| |___ 
+	    / _ \| ' \/ _ \/ _` / -_)
+	   /_/ \_\_||_\___/\__,_\___|
+	================================
+	Minimalist monochrome UI system
+	Component showcase page
+	
+	v1.0.0
+-->
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Anode - Component Showcase</title>
+		<link rel="stylesheet" href="anode.min.css">
+	</head>
+	<body class="crt">
+		<div class="wrap fade-in">
+			<!-- Header / Page Layout -->
+			<header class="grid split-auto mb-3 row-center">
+				<div class="avatar lg" aria-hidden="true"></div>
+				<div>
+					<h1 class="m-0 title">Anode UI System</h1>
+					<p class="tagline muted m-0">Component library reference and documentation.</p>
+				</div>
+			</header>
+
+			<!-- Breadcrumbs -->
+			<nav aria-label="Breadcrumb" class="mb-2">
+				<ul class="breadcrumb">
+					<li><a href="#">System</a></li>
+					<li><a href="#">Library</a></li>
+					<li class="muted" aria-current="page">Components</li>
+				</ul>
+			</nav>
+
+			<!-- Split Layout -->
+			<section class="grid split-aside mb-3">
+				<!-- Sidebar / Nav List -->
+				<aside class="hide-mobile">
+					<div class="box mb-2" style="position: sticky; top: 2rem;">
+						<h2 class="tiny muted m-0 mb-1">COMPONENTS</h2>
+						<ul class="nav-list">
+							<li><a href="#typography" class="active">Typography</a></li>
+							<li><a href="#buttons">Buttons & Indicators</a></li>
+							<li><a href="#forms">Form Elements</a></li>
+							<li><a href="#data">Data Display</a></li>
+							<li><a href="#feedback">Feedback & Status</a></li>
+							<li><a href="#overlays">Overlays & Modals</a></li>
+						</ul>
+					</div>
+				</aside>
+
+				<!-- Main Content -->
+				<main class="grid grid-2">
+					
+					<!-- Section: Typography & Base -->
+					<article id="typography" class="card" style="grid-column: 1 / -1;">
+						<div class="card-header row row-between row-center">
+							<h2 class="m-0">Typography & Base</h2>
+							<span class="badge chip">Core</span>
+						</div>
+						<div class="grid grid-2 mt-2">
+							<div>
+								<h3>Heading Elements</h3>
+								<p>Standard text blocks for rendering paragraphs. Contains <a href="#">inline links</a> with hover states. Supports <span class="muted">muted text</span> for secondary information, and <span class="tiny">tiny text</span> for captions.</p>
+								<div class="sep"></div>
+								<h2 class="m-0">Statistics</h2>
+								<div class="row row-baseline mt-1">
+									<h1 class="m-0" style="font-size: 3rem;">99.9%</h1>
+									<span class="muted">Uptime</span>
+								</div>
+							</div>
+							<div>
+								<h3>Code Block</h3>
+								<p class="tiny muted m-0 mb-1">Displays preformatted monospaced text for commands or source code.</p>
+								<pre class="m-0"><code>function init() {
+  console.log("Anode online.");
+  return true;
+}</code></pre>
+							</div>
+						</div>
+					</article>
+
+					<!-- Section: Buttons & Indicators -->
+					<article id="buttons" class="card interactive">
+						<h2 class="m-0 mb-1">Actions & Buttons</h2>
+						<p class="tiny muted mb-2">Used to trigger actions, submit forms, or navigate.</p>
+						
+						<div class="row row-wrap mb-2">
+							<button class="btn btn-primary">Primary</button>
+							<button class="btn">Secondary</button>
+							<button class="btn btn-ghost">Ghost</button>
+							<button class="btn btn-icon" aria-label="Settings">⚙</button>
+						</div>
+
+						<h3 class="tiny muted m-0 mb-1">BUTTON GROUP & PAGINATION</h3>
+						<div class="btn-group mb-2">
+							<button class="btn">Prev</button>
+							<button class="btn active">1</button>
+							<button class="btn">2</button>
+							<button class="btn">3</button>
+							<button class="btn">Next</button>
+						</div>
+					</article>
+
+					<aside class="card">
+						<h2 class="m-0 mb-1">Badges & Avatars</h2>
+						<p class="tiny muted mb-2">Visual indicators for status, categories, or users.</p>
+						
+						<div class="row mb-2">
+							<span class="badge solid">Critical</span>
+							<span class="badge">Stable</span>
+							<span class="badge ghost">Pending</span>
+						</div>
+
+						<h3 class="tiny muted m-0 mb-1">AVATAR GROUP</h3>
+						<div class="avatar-group">
+							<div class="avatar">A</div>
+							<div class="avatar">B</div>
+							<div class="avatar">C</div>
+						</div>
+					</aside>
+
+					<!-- Section: Forms (Full width) -->
+					<article id="forms" class="card" style="grid-column: 1 / -1;">
+						<h2 class="m-0 mb-1">Form Elements & Inputs</h2>
+						<p class="tiny muted mb-2">Components for collecting user data and configuration.</p>
+						
+						<form class="grid grid-2">
+							<!-- Standard Inputs -->
+							<div>
+								<div class="form-group">
+									<label class="form-label">Username <span class="muted">(Text Input)</span></label>
+									<input type="text" class="input" value="admin_root">
+								</div>
+								<div class="form-group">
+									<label class="form-label">Access Level <span class="muted">(Select/Dropdown)</span></label>
+									<select class="select">
+										<option>Read-only</option>
+										<option selected>Administrator</option>
+										<option>Superuser</option>
+									</select>
+								</div>
+								<div class="form-group">
+									<label class="form-label">Public Key <span class="muted">(Textarea)</span></label>
+									<textarea class="textarea" rows="3">ssh-rsa AAAAB3NzaC1yc2E...</textarea>
+								</div>
+							</div>
+							
+							<!-- Specialized Inputs & Toggles -->
+							<div>
+								<div class="form-group">
+									<label class="form-label">System Date & Color <span class="muted">(Native Pickers)</span></label>
+									<div class="row">
+										<input type="date" class="input">
+										<input type="color" class="input" value="#76ff9f">
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="form-label">Upload Keyfile <span class="muted">(File Upload)</span></label>
+									<input type="file" class="input">
+								</div>
+								<div class="sep"></div>
+								<div class="form-group">
+									<label class="form-label">Security Settings</label>
+									<div class="row row-between mt-1">
+										<label class="check-label">
+											<input type="checkbox" checked> Enable Firewall
+										</label>
+										<!-- Switch / Toggle -->
+										<label class="check-label m-0">
+											<input type="checkbox" class="toggle" checked>
+										</label>
+									</div>
+									<div class="row row-between mt-1">
+										<label class="check-label">
+											<input type="radio" name="mode" checked> Strict Mode
+										</label>
+										<label class="check-label">
+											<input type="radio" name="mode"> Dev Mode
+										</label>
+									</div>
+								</div>
+							</div>
+						</form>
+					</article>
+
+					<!-- Section: Data Display -->
+					<article id="data" class="card" style="grid-column: 1 / -1;">
+						<!-- Tabs -->
+						<div class="tabs mb-2">
+							<div class="tab active">Data Grid</div>
+							<div class="tab">Properties</div>
+							<div class="tab">File Tree</div>
+						</div>
+						
+						<div class="grid grid-2">
+							<!-- Table -->
+							<div class="table-wrap" style="grid-column: 1 / -1;">
+								<table class="table">
+									<thead>
+										<tr>
+											<th>ID</th>
+											<th>Process</th>
+											<th>Status</th>
+											<th>Memory</th>
+											<th>Action</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td>0x1A</td>
+											<td>kernel_task</td>
+											<td><span class="badge solid">Running</span></td>
+											<td class="muted">1.2 GB</td>
+											<td><a href="#">Kill</a></td>
+										</tr>
+										<tr>
+											<td>0x2B</td>
+											<td>sys_monitor</td>
+											<td><span class="badge">Sleeping</span></td>
+											<td class="muted">45 MB</td>
+											<td><a href="#">Wake</a></td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+
+							<!-- Description List -->
+							<div class="mt-2">
+								<h3 class="tiny muted m-0 mb-1">DESCRIPTION LIST</h3>
+								<dl class="dl">
+									<dt class="dt">Architecture</dt>
+									<dd class="m-0">x86_64</dd>
+									<dt class="dt">Kernel Ver</dt>
+									<dd class="m-0">5.15.0-generic</dd>
+									<dt class="dt">Uptime</dt>
+									<dd class="m-0">42 days, 12:04</dd>
+								</dl>
+							</div>
+
+							<!-- File Tree -->
+							<div class="mt-2">
+								<h3 class="tiny muted m-0 mb-1">FILE TREE</h3>
+								<ul class="tree">
+									<li>/var
+										<ul class="tree">
+											<li>/log
+												<ul class="tree">
+													<li>syslog</li>
+													<li>auth.log</li>
+												</ul>
+											</li>
+											<li>/www</li>
+										</ul>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</article>
+
+					<!-- Section: Feedback & Status -->
+					<article id="feedback" class="card" style="grid-column: 1 / -1;">
+						<h2 class="m-0 mb-1">Feedback & States</h2>
+						
+						<div class="grid grid-2">
+							<!-- Alerts & Spinners -->
+							<div>
+								<div class="alert alert-solid mb-1">
+									<strong>Alert Banner:</strong> Process completed successfully.
+								</div>
+								<div class="alert mb-2">
+									<strong>Notice:</strong> Updates are available for 3 packages.
+								</div>
+								
+								<div class="row row-center mb-1">
+									<div class="spinner"></div>
+									<span>Awaiting server response...</span>
+								</div>
+								
+								<h3 class="tiny muted m-0 mb-1 mt-2">SKELETON LOADING</h3>
+								<div class="skeleton"></div>
+								<div class="skeleton" style="width: 70%;"></div>
+								<div class="skeleton" style="width: 40%;"></div>
+							</div>
+
+							<!-- Timeline & Progress -->
+							<div>
+								<h3 class="tiny muted m-0 mb-1">TIMELINE / STEPPER</h3>
+								<ul class="timeline m-0 mb-2">
+									<li class="timeline-item">
+										<div class="row row-between row-center">
+											<strong>Initialization</strong>
+											<span class="tiny muted">Done</span>
+										</div>
+									</li>
+									<li class="timeline-item">
+										<div class="row row-between row-center">
+											<strong>Downloading Assets</strong>
+											<span class="badge ghost">In Progress</span>
+										</div>
+										<div class="progress mt-1">
+											<div class="progress-bar" style="width: 65%;"></div>
+										</div>
+									</li>
+								</ul>
+								
+								<!-- Empty State -->
+								<div class="box text-center mt-2" style="border: 1px dashed var(--border); background: transparent;">
+									<div class="muted mb-1">∅</div>
+									<p class="tiny muted m-0">No records found matching query.</p>
+								</div>
+							</div>
+						</div>
+					</article>
+
+					<!-- Section: Overlays & Modals -->
+					<article id="overlays" class="card" style="grid-column: 1 / -1;">
+						<h2 class="m-0 mb-1">Overlays & Modals</h2>
+						<p class="tiny muted mb-2">Components that render on top of the main UI layer.</p>
+						
+						<div class="row row-wrap">
+							<!-- Native Dialog Trigger -->
+							<button class="btn btn-primary" onclick="document.getElementById('demoModal').showModal()">Open Dialog Modal</button>
+							
+							<!-- Tooltip -->
+							<button class="btn btn-ghost" data-tooltip="Displays brief contextual info">Hover for Tooltip</button>
+							
+							<!-- Dropdown / Action Menu -->
+							<div class="dropdown-wrap">
+								<button class="btn">Action Menu ↘</button>
+								<div class="dropdown-menu">
+									<a href="#">Edit Properties</a>
+									<a href="#">Duplicate</a>
+									<div class="sep m-0"></div>
+									<a href="#" class="muted">Delete...</a>
+								</div>
+							</div>
+						</div>
+					</article>
+				</main>
+			</section>
+
+			<footer>
+				<div class="sep"></div>
+				<div class="row row-between text-center">
+					<p class="tiny muted m-0">(c) Robert Y. Stanford, Anode UI | License MIT</p>
+					<div class="row gap-1">
+						<a href="#" class="tiny">Documentation</a>
+						<a href="#" class="tiny">Repository</a>
+					</div>
+				</div>
+			</footer>
+		</div>
+
+		<!-- Dialog / Confirm Modal / Command Palette Concept -->
+		<dialog id="demoModal" class="modal">
+			<h2 class="m-0 mb-1">Confirm Execution</h2>
+			<p>Are you sure you want to deploy these changes to the production server? This action will overwrite existing configuration.</p>
+			
+			<div class="form-group mt-2">
+				<label class="form-label tiny muted">TYPE 'CONFIRM' TO PROCEED</label>
+				<input type="text" class="input" placeholder="...">
+			</div>
+
+			<div class="row mt-2" style="justify-content: flex-end;">
+				<button class="btn btn-ghost" onclick="this.closest('dialog').close()">Cancel</button>
+				<button class="btn btn-primary" onclick="this.closest('dialog').close()">Execute</button>
+			</div>
+		</dialog>
+	</body>
+</html>
